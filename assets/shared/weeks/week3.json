@@ -1,0 +1,34 @@
+{
+	"storyName": "PICO",
+	"hideFreeplay": false,
+	"weekBackground": "philly",
+	"weekBefore": "week2",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"pico",
+		"bf",
+		"gf"
+	],
+	"songs": [
+		[
+			"Test Subject",
+			"pico",
+			[
+				148,
+				22,
+				83
+			]
+		],
+		[
+			"Test Experiment",
+			"pico",
+			[
+				113,
+				113,
+				113
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Week 3"
+}
